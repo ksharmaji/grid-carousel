@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body,html {
+  height:100%;
+  width:100%;
+}
+body{
+    background-color: black;
+}
+.parent{
+    display: flex;
+    flex-wrap: nowrap;
+    width: 100%;
+    background-color: black;
+    overflow: auto;
+}
+.parent::-webkit-scrollbar{
+    background-color: royalblue;
+    height: 7px;
+}.parent::-webkit-scrollbar-thumb{
+    background-color: blue;
+   
+}
+.parent .child{
+    flex-shrink: 0;
+    height: 250px;
+    width: 250px;
+    background-color: white;
+    margin: 10px;
+}
+.child img{
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
